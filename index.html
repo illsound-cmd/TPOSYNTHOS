@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TPOSYNTHOS // Telemetry Granular Synthesizer</title>
+  <link rel="stylesheet" href="./src/styles/cad.css" />
+</head>
+<body>
+  <div class="outer-frame" id="app-frame">
+    <main class="cad-grid" id="cad-grid">
+      <section class="mod" id="m01">
+        <header class="mod-hdr"><span class="mod-title">OSC DIAGNOSTIC MATRIX</span><span class="mod-code">TET-166 / DX-07</span></header>
+        <div class="mod-body" data-slot="m01"></div>
+      </section>
+
+      <section class="mod" id="m09">
+        <header class="mod-hdr"><span class="mod-title">LFO DATA · SPECTRUM</span><span class="mod-code">SIG-02</span></header>
+        <div class="mod-body" data-slot="m09"></div>
+      </section>
+
+      <section class="mod" id="m14">
+        <header class="mod-hdr"><span class="mod-title">SECTOR SCAN</span><span class="mod-code">R3 16</span></header>
+        <div class="mod-body" data-slot="m14"></div>
+      </section>
+
+      <section class="mod" id="m15">
+        <header class="mod-hdr"><span class="mod-title">LEVEL STACK</span><span class="mod-code">STK 04</span></header>
+        <div class="mod-body" data-slot="m15"></div>
+      </section>
+
+      <section class="mod" id="m10">
+        <header class="mod-hdr"><span class="mod-title">TETVISION · SECTOR MAP 21-B</span><span class="mod-code">MAP 4X5</span></header>
+        <div class="mod-body" data-slot="m10"></div>
+      </section>
+
+      <div class="mod-stack" id="m13">
+        <section class="mod m13-alt" id="m13-top">
+          <header class="mod-hdr"><span class="mod-title">ALTITUDE</span><span class="mod-code">ALT 06</span></header>
+          <div class="mod-body" data-slot="m13-top"></div>
+        </section>
+        <section class="mod m13-tank" id="m13-bot">
+          <div class="mod-body" data-slot="m13-bot"></div>
+        </section>
+      </div>
+
+      <section class="mod" id="m16">
+        <header class="mod-hdr"><span class="mod-title">SIGNAL DECODE</span><span class="mod-code">TX 049</span></header>
+        <div class="mod-body" data-slot="m16"></div>
+      </section>
+
+      <section class="mod" id="m19">
+        <header class="mod-hdr"><span class="mod-title">VOICE STATUS</span><span class="mod-code">DSP 08</span></header>
+        <div class="mod-body" data-slot="m19"></div>
+      </section>
+
+      <section class="mod" id="m20">
+        <header class="mod-hdr"><span class="mod-title">PARTICLE SPEC</span><span class="mod-code">PC 89</span></header>
+        <div class="mod-body" data-slot="m20"></div>
+      </section>
+
+      <section class="mod" id="m02">
+        <header class="mod-hdr"><span class="mod-title">HARMONIC ENERGY · SEQ</span><span class="mod-code">PWR-10</span></header>
+        <div class="mod-body" data-slot="m02"></div>
+      </section>
+
+      <section class="mod" id="m03">
+        <header class="mod-hdr"><span class="mod-title">RESONANCE CELL</span><span class="mod-code">A1</span></header>
+        <div class="mod-body" data-slot="m03"></div>
+      </section>
+
+      <section class="mod" id="m04">
+        <header class="mod-hdr"><span class="mod-title">VOICE FEED · WAVEFORM</span><span class="mod-code">VOX-12</span></header>
+        <div class="mod-body" data-slot="m04"></div>
+      </section>
+
+      <section class="mod" id="m17">
+        <header class="mod-hdr"><span class="mod-title">CORE SLICE</span><span class="mod-code">CS-13</span></header>
+        <div class="mod-body" data-slot="m17"></div>
+      </section>
+
+      <section class="mod" id="m05">
+        <header class="mod-hdr"><span class="mod-title">GATHERER XY MATRIX</span><span class="mod-code">SEC 14</span></header>
+        <div class="mod-body" data-slot="m05"></div>
+      </section>
+
+      <section class="mod" id="m06">
+        <header class="mod-hdr"><span class="mod-title">TERRAIN ENV</span><span class="mod-code">TF 15</span></header>
+        <div class="mod-body" data-slot="m06"></div>
+      </section>
+
+      <section class="mod" id="m07">
+        <header class="mod-hdr"><span class="mod-title">SYNTH CLOCK · ID</span><span class="mod-code">02/06</span></header>
+        <div class="mod-body" data-slot="m07"></div>
+      </section>
+
+      <section class="mod" id="m18">
+        <header class="mod-hdr"><span class="mod-title">SECTOR LOAD</span><span class="mod-code">P1 192</span></header>
+        <div class="mod-body" data-slot="m18"></div>
+      </section>
+
+      <section class="mod" id="m08">
+        <header class="mod-hdr"><span class="mod-title">SIGNAL · DECODE</span><span class="mod-code">DEC-18</span></header>
+        <div class="mod-body" data-slot="m08"></div>
+      </section>
+
+      <section class="mod" id="m11">
+        <header class="mod-hdr"><span class="mod-title">WIND SYSTEM</span><span class="mod-code">W4</span></header>
+        <div class="mod-body" data-slot="m11"></div>
+      </section>
+
+      <section class="mod" id="m12">
+        <header class="mod-hdr"><span class="mod-title">NAV FIX · HEADING</span><span class="mod-code">HDG 20</span></header>
+        <div class="mod-body" data-slot="m12"></div>
+      </section>
+    </main>
+
+    <div class="audio-init-bar" id="audio-init-bar">
+      <button type="button" class="pill active init-btn" id="btn-init-audio">[ INITIALIZE AUDIO ]</button>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+  <script id="sse-reload-client">
+    try {
+      if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
+        const es = new EventSource('/__reload');
+        es.onmessage = (e) => { if (e.data === 'reload') location.reload(); };
+      }
+    } catch (_) {}
+  </script>
+</body>
+</html>
